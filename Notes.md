@@ -91,7 +91,7 @@ May span multiple systems or the entire sector as timed passive events, f.e. spe
 - general:
     - credits: main currency
     - antimatter: fuel for jumping between systems, effectively time-gated "stamina"
-    - **(FC)** scrap: no idea yet lol, maybe for makeshift upgrades/repairs at scavenger and pirate stations? stuff like that? TBD
+    - **(FC)** scrap: no idea yet lol, most likely for fixing/refilling drones, maybe also for makeshift upgrades/repairs at scavenger and pirate stations? stuff like that? TBD
 - consumables:
     - beacons: needed to complete certain events or to force random encounters, TBD
     - **(FC)** astral anchor: "teleport" to the capital of the current sector, maybe also used to temporarily group players together for some "wormhole/extradimensional" dungeon-like instance, TBD
