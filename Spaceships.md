@@ -23,8 +23,11 @@ Spaceships can take damage to the hull/plating during combat
 ## Crew
 
 Always max 3 crew members active on the ship
+
 Each crew member has a species and classes - both of these provide certain buffs to the ship
+
 Some buffs stack while others dont (f.e. might be worth having 2 engineers but not 2 pilots)
+
 Additional N crew members may be "stored" for swapping OOC in cryostasis
     - **(FC)** should allow utilizing these hybernated members for special crew missions or leaving them to steward player-owned space stations (TBD)
     - **(FFC)** manual turn based combat for crew missions
