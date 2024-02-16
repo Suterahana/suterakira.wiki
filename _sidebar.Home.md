@@ -1,6 +1,6 @@
 # WORK IN PROGRESS NOTES
 
-## [General](Notes)
+## [General Notes](Notes)
 
 - [Spaceships](Spaceships)
 - [Factions](Factions)
