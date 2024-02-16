@@ -32,15 +32,15 @@ only PAL (Player Account Level, name TBD) carries over, with stuff like better s
 
 Different combat rules for squad combat (3v3 f.e.) and boss fights (huge ships divided into different segments that have to be defeated separatedly)
 
-**(FFC)** Turn based [crew](#crew) missions combat
+**(FFC)** Turn based [crew](spaceships#crew) missions combat
 
 ### Progression
 
 - Get better [spaceships](#spaceships)
-- Upgrade [spaceship modules](#ship-modules)
-- Get better [crew](#crew)
+- Upgrade [spaceship modules](spaceships#ship-modules)
+- Find and recruit better [crew](spaceships#crew)
 - **(FC)** Level crew up
-- Get better [spaceship components](#ship-components) (weapons/shields/drones)
+- Loot better [spaceship components](spaceships#ship-components) (weapons/shields/drones)
 - Level up PAL (astral renown / unirenown)
 - **(FC)** Gain reputation with [factions](#factions) (unlock more quests, trade discounts, etc.)
 - Influence galaxy via events and faction donations
@@ -77,13 +77,13 @@ Encounter with a space ship, may be either automatic on f.e. entering a system, 
 
 Example ship types:
 
-- faction
+- empire ships
   - military
   - civilians
 - pirates
-- crisis
-- **(FC)** sentient/organic ? (space amoebas and shit)
-- other players
+- crisis/hostiles
+- **(FC)** sentient/organic ? (space amoebas etc)
+- other players (pvp or trading)
 
 ### Beacons
 
@@ -115,10 +115,11 @@ May span multiple systems or the entire sector as timed passive events, f.e. spe
   - synthcores (AI crisis)
   - bioessence (swarm crisis)
 
-IDEA: resources for crafting, replaces "scrap" or "minerals"
-- level 1: Minerals (OR "scrap")
+IDEA: resources category specifically for crafting, replaces "scrap" or "minerals"
+
+- level 1: either Minerals or Scrap I guess?
 - level 2: Alloys
-- level 3: Semiconductors
+- level 3: Superconductors
 - level 4: S-Matter (strange matter)
 
 Could be used with certain crafting modules, at specific space stations that accept those as a currency and for repairing/"refilling" of damaged drones and (TBD) torpedoes (ammo, but not sure if I'll go with it)
