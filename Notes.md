@@ -114,6 +114,14 @@ May span multiple systems or the entire sector as timed passive events, f.e. spe
   - synthcores (AI crisis)
   - bioessence (swarm crisis)
 
+IDEA: resources for crafting, replaces "scrap" or "minerals"
+- level 1: Minerals (OR "scrap")
+- level 2: Alloys
+- level 3: Semiconductors
+- level 4: S-Matter (strange matter)
+
+Could be used with certain crafting modules, at specific space stations that accept those as a currency and for repairing/"refilling" of damaged drones and (TBD) torpedoes (ammo, but not sure if I'll go with it)
+
 ## Spaceships
 
 [Detailed spaceship notes](Spaceships)
