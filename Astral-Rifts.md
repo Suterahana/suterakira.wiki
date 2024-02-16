@@ -18,7 +18,7 @@ Invasion begins on multiple scattered predetermined systems and initially spread
 
 ### Stage II - 1 week
 
-Counteroffensive efforts begin, the Empires will start building military stations and asking for donations to retake hostile systems. Timed invasion events available.
+Counteroffensive efforts begin, the Empires will start building military stations and asking for donations to retake hostile systems. Timed system assault/defense events available.
 
 ### Stage III - 3 weeks
 
