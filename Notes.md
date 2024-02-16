@@ -8,6 +8,7 @@
 ### Exploration
 
 - Get n of anitimatter (hyperpsace fuel) every k hours (example: 2 every 8 hours, initially caps at 8 but the cap can be later increased by player account level - PAL, name TBD)
+- PAL NAME SUGGESTION: Unirenown or Astral Renown (AR)
 - Use antimatter to make jumps to neighboring systems
 - Simple galaxy/system layout, with f.e. cardinal coords
   - IDEA: galaxy can be divided into sectors each containing 15-20 systems, travelling from sector to sector takes more antimatter ? and can be done only via specific systems, sector denoted by letter, therefore example coordinates could be: A.3.5, B.0.0, C.2.8 etc, let's for now say 6 sectors x 15-20 systems
@@ -27,8 +28,6 @@ Should be complex but fully automatic, damages on spaceship and components can b
 Other than some pvp duels and some of the "dungeon" type events, battle lost = game over, you start again with a new ship, crew and in random place
 
 only PAL (Player Account Level, name TBD) carries over, with stuff like better starting options and certain traits/talents/passives, like increasing antimatter cap
-
-PAL NAME SUGGESTION: Unirenown or Astral Renown (AR)
 
 Different combat rules for squad combat (3v3 f.e.) and boss fights (huge ships divided into different segments that have to be defeated separatedly)
 
