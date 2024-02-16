@@ -7,7 +7,7 @@
 
 ## Seasons
 
-I. [Astral Rifts](Astral Rift) (Voidborne)
+I. [Astral Rifts](Astral Rifts) (Voidborne)
 
 II. [Shadow Council](Shadow Council) (PvP Faction Control)
 
