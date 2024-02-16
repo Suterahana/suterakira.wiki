@@ -1,5 +1,7 @@
 # Spaceships
 
+*[back to general Notes](Notes)*
+
 *(OOC - out of combat)*
 
 IDEA: Tiers - D C B A S X, basically how good and expensive the spaceship is

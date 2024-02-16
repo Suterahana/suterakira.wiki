@@ -1,5 +1,7 @@
 # Factions
 
+*[back to general Notes](Notes)*
+
 (ALL NAMES ARE PLACEHOLDERS AND TBD)
 
 ## Organizations
