@@ -16,7 +16,7 @@ Events regarding the incoming invasion and preparation, early chance to get a he
 
 Invasion begins on multiple scattered predetermined systems and initially spreads very quickly, at this stage, the players are urged to completely avoid hostile systems
 
-### Stage II - 1 week
+### Stage II - 2 weeks
 
 Counteroffensive efforts begin, the Empires will start building military stations and asking for donations to retake hostile systems. Timed invasion events available.
 
