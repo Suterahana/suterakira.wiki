@@ -7,7 +7,7 @@
 ## Organizations
 
 - **Friendly**:
-  - Singularity Group: Singularity Insititues, which are stations to turn-in crisis currency that offer seasonal tech tree upgrades, events, quests and leaderboard rewards, at some point will start offering thigns like free repairs, direct "teleports" to certain special events etc.
+  - Singularity Nexus: Sinsititues, which are the stations to turn-in crisis currency that offer seasonal tech tree upgrades, events, quests and leaderboard rewards, at some point will start offering thigns like free repairs, direct "teleports" to certain special events etc.
   - **(FC)** USDL (United Stellar Defense Legion): combined militaries of friendly Alliance Empires - relevant for endgame content
 - **Neutral**:
   - Scrappers' Guild: special upgrades & quests, repairs, trade-in "scrap" currency maybe?

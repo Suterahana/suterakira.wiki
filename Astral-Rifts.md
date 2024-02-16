@@ -5,8 +5,9 @@
 Main enemy: interdimensional Voidborne assaulting random systems via Astral Rifts
 
 Seasonal currencies:
- - Voidstrands: defeating Voidborne spaceships
- - Astral Threads: closing Astral Rifts and events
+
+- Voidstrands: defeating Voidborne spaceships
+- Astral Threads: closing Astral Rifts and events
 
 ### Prologue - 3 days
 

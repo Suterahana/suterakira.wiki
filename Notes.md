@@ -1,4 +1,4 @@
-# Notes
+# General Notes
 
 **(FC)** - Future Content
 
@@ -8,7 +8,8 @@
 
 ### Exploration
 
-- Get n of anitimatter (hyperpsace fuel) every k hours (example: 2 every 8 hours, initially caps at 8 but the cap can be later increased by player account level, Unirenown - UR)
+- Get n of anitimatter (hyperpsace fuel) every k hours (example: 1 every 160 minutes for total of 9 a day, initially caps at 12 but the cap can be later increased by the player account level - Singularity Index - SI)
+- rare Warp Cores can be used to instantly replenish some antimatter
 - Use antimatter to make jumps to neighboring systems
 - Simple galaxy/system layout, with f.e. cartesian coords
   - IDEA: galaxy can be divided into sectors each containing 15-20 systems, travelling from sector to sector takes more antimatter ? and can be done only via specific systems, sector denoted by letter, therefore example coordinates could be: A.3.5, B.0.0, C.2.8 etc, let's for now say 6 sectors x 15-20 systems
@@ -27,7 +28,7 @@ Should be complex but fully automatic, damages on spaceship and components can b
 
 Other than some pvp duels and some of the "dungeon" type events, battle lost = game over, you start again with a new ship, crew and in random place
 
-only UR (Player account evel, unirenown) carries over, with stuff like better starting options and certain traits/talents/passives, like increasing antimatter cap
+only SI (Player account level - Singularity Index) carries over, with stuff like better starting options and certain traits/talents/passives, like increasing antimatter cap
 
 Different combat rules for squad combat (3v3 f.e.) and boss fights (huge ships divided into different segments that have to be defeated separatedly)
 
@@ -40,7 +41,7 @@ Different combat rules for squad combat (3v3 f.e.) and boss fights (huge ships d
 - Find and recruit better [crew](spaceships#crew)
 - **(FC)** Level crew up
 - Loot better [spaceship components](spaceships#ship-components) (weapons/shields/drones)
-- Level up UR (unirenown)
+- Level up SI (Singularity Index)
 - **(FC)** Gain reputation with [factions](#factions) (unlock more quests, trade discounts, etc.)
 - Influence galaxy via events and faction donations
   - Example scenario: there's a star system controlled by faction X building a military space station. Next to it are the star systems controlled by hostiles, let's say current "crisis" The Swarm. Players may donate to this military station to help build it, if enough players donate in time, it will be built before The Swarm attack, battle event will be available and after some time another event will take the entire station to the hostile systems, allowing players to battle to regain control over them and collect even points, by killing hostiles and doing mini-events, for rewards when the event ends. If the players fail to donate enough for the military station (for example over tho course of week or two) all X faction assets in their system will be destroyed and the system will be overtaken by The Swarm.
@@ -86,7 +87,7 @@ Example ship types:
 
 ### Beacons
 
-Distress signal: either a pirate trap, an anomaly, ship graveyard with some free resources, or an opportunity to help a stranded vessel for a lot of UR exp
+Distress signal: either a pirate trap, an anomaly, ship graveyard with some free resources, or an opportunity to help a stranded vessel for a lot of SI exp
 
 ### Events
 
@@ -100,10 +101,11 @@ May span multiple systems or the entire sector as timed passive events, f.e. spe
   - antimatter: fuel for jumping between systems, effectively time-gated "stamina"
   - **(FC)** scrap: no idea yet lol, most likely for fixing/refilling drones, maybe also for makeshift upgrades/repairs at scavenger and pirate stations? stuff like that? TBD
 - consumables:
-  - beacons: needed to complete certain events or to force random encounters, TBD
-  - **(FC)** astral anchor: "teleport" to the capital of the current sector, maybe also used to temporarily group players together for some "wormhole/extradimensional" dungeon-like instance, TBD
+  - warp core: gain a lot at first, then quite rare, restores x antimatter on use
+  - **(FC)** beacons: needed to complete certain events or to force random encounters, TBD
+  - **(FC)** quantum anchor: "teleport" to the capital of the current sector, maybe also used to temporarily group players together for some "wormhole/extradimensional" dungeon-like instance, TBD
   - grey goo: "medkits": quick repair hull and components out of combat
-  - IDEA: Emergency FTL Engine - extremely rare single use respawn after lost battle token
+  - IDEA: Emergency FTL Engine - extremely rare single use token to "respawn" after lost battle instead of dying
 - trade goods: those do nothing and are only used for selling - different types have different values per system/faction
   - minerals
   - trinkets
@@ -114,14 +116,14 @@ May span multiple systems or the entire sector as timed passive events, f.e. spe
   - synthcores (AI crisis)
   - bioessence (swarm crisis)
 
-IDEA: resources category specifically for crafting, replaces "scrap" or "minerals"
+**(FC)** IDEA: resources category specifically for crafting
 
-- level 1: either Minerals or Scrap I guess?
+- level 1: Scrap
 - level 2: Alloys
 - level 3: Superconductors
 - level 4: S-Matter (strange matter)
 
-Could be used with certain crafting modules, at specific space stations that accept those as a currency and for repairing/"refilling" of damaged drones and (TBD) torpedoes (ammo, but not sure if I'll go with it)
+**(FC)** Could be used with certain crafting modules, at specific space stations that accept those as a currency and for repairing/"refilling" of damaged drones and (TBD) torpedoes (ammo, but not sure if I'll go with it)
 
 ## Spaceships
 
@@ -146,7 +148,7 @@ Could be used with certain crafting modules, at specific space stations that acc
 ### Organizations
 
 - **Friendly**:
-  - Singularity Group
+  - Singularity Nexus
   - **(FC)** USDL (United Stellar Defense Legion)
 - **Neutral**:
   - Scrappers' Guild: special upgrades & quests, repairs, trade-in "scrap" currency maybe?
