@@ -1,6 +1,7 @@
 # Notes
 
 **(FC)** - Future Content
+
 **(FFC)** - Far Future Content
 
 ## Gameplay Loop
