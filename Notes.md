@@ -208,3 +208,8 @@ not sure yet tho, maybe pirates?
 - **(FC)** "Empire"? (human supremacist xenophobic empire cuz why not)
 
 Current idea is that each season will have story and events focusing on a single crisis, but some rare singular systems or encounters utilizing other hostile factions should also exist
+
+## TODOs and Suggestions
+
+- Settle on the name for PAL
+- came up with different name for star system or ship system to avoid disambiguate the two without having to use 2 words each time
