@@ -33,7 +33,6 @@ Different combat rules for squad combat (3v3 f.e.) and boss fights (huge ships d
 
 **(FFC)** Turn based [crew](#crew) missions combat
 
-
 ### Progression
 
 - Get better [spaceships](#spaceships)
@@ -215,3 +214,6 @@ Current idea is that each season will have story and events focusing on a single
 - Come up with a different name for either star system or ship system to disambiguate the two without having to use 2 words each time
   - example: ship system -> ship module? in that case we would have "hot" swappable components (weapons, shields, drones) and semi-permament modules (piloting module, generator module, etc.)
 - Figure out if any of the modules would make sense to be changed to components
+- flesh out factions, figure out naming to disambiguate stellaris-like empires (basically big country-like factions) and the rest like organizations and hostiles
+  - the first make sense to be called factions and the rest organizations and hostiles but it would be nice to also have a name encompassing all of these
+  - or maybe give the stellaris-like stuff a different name, not empires though
