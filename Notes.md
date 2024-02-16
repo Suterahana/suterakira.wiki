@@ -212,4 +212,6 @@ Current idea is that each season will have story and events focusing on a single
 ## TODOs and Suggestions
 
 - Settle on the name for PAL
-- Come up with different name for star system or ship system to avoid disambiguate the two without having to use 2 words each time
+- Come up with a different name for either star system or ship system to disambiguate the two without having to use 2 words each time
+  - example: ship system -> ship module? in that case we would have "hot" swappable components (weapons, shields, drones) and semi-permament modules (piloting module, generator module, etc.)
+- Figure out if any of the modules would make sense to be changed to components
