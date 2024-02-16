@@ -1,5 +1,5 @@
 # WORK IN PROGRESS NOTES
 
-# [General](Notes)
+## [General](Notes)
 
-## - [Factions](Factions)
+- [Factions](Factions)
