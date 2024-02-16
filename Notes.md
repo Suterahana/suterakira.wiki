@@ -21,7 +21,8 @@
 
 ### Combat
 
-Should be complex but fully automatic, damages on spaceship and components can be lasting and need spending resources to fix them
+Should be complex but fully automatic, damages on spaceship and components can be lasting and need spending resources to fix them. 
+
 Other than some pvp duels and some of the "dungeon" type events, battle lost = game over, you start again with a new ship, crew and in random place
 only PAL (Player Account Level, name TBD) carries over, with stuff like better starting options and certain traits/talents/passives, like increasing antimatter cap
 
