@@ -6,7 +6,7 @@
 
 ### Exploration
 
-- Get n of anitimatter (hyperpsace fuel) every k hours (example: 2 every 8 hours, initially caps at 8 but can the cap can be later increased by player account level, PAL name TBD)
+- Get n of anitimatter (hyperpsace fuel) every k hours (example: 2 every 8 hours, initially caps at 8 but the cap can be later increased by player account level, PAL name TBD)
 - Use antimatter to make jumps to neighboring systems
 - Simple galaxy/system layout, with f.e. cardinal coords
     - IDEA: galaxy can be divided into sectors each containing 15-20 systems, travelling from sector to sector takes more antimatter ? and can be done only via specific systems, sector denoted by letter therfore example coordinates: A.3.5, B.0.0, C.2.8 etc, let's for now say 6 sectors x 15-20 systems
