@@ -7,11 +7,11 @@
 
 ## Seasons
 
-I. [Astral Rifts](Astral Rifts) (Voidborne)
+I. [Astral Rifts](Astral%20Rifts) (Voidborne)
 
-II. [Shadow Council](Shadow Council) (PvP Faction Control)
+II. [Shadow Council](Shadow%20Council) (PvP Faction Control)
 
-III. [Synth Trifecta](Synth Trifecta) (Rogue AIs)
+III. [Synth Trifecta](Synth%20Trifecta) (Rogue AIs)
 
-IV. [The Propagation](The Propagation) (Pestilence / The Swarm)
+IV. [The Propagation](The%20Propagation) (Pestilence / The Swarm)
 
