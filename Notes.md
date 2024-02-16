@@ -60,7 +60,7 @@ Different combat rules for squad combat (3v3 f.e.) and boss fights (huge ships d
 
 - colonized: owned by a [faction](#factions), usually with options to trade, repair ship and get/turn-in a simple quest
 - **(FC)** hostile: taken over by a crisis, who tf knows yet, probably the same as barren for now
-- barren: perform a planet scan to have a chance to gain some resources / components, chance and the rewards may be improved by upgrading Surface Probe module.
+- barren: perform a planet scan to have a chance to gain some resources / components, chance and the rewards may be improved by upgrading Probe module.
 
 ### Stations
 
@@ -116,63 +116,17 @@ May span multiple systems or the entire sector as timed passive events, f.e. spe
 
 ## Spaceships
 
-IDEA: Tiers - D C B A S X, basically how good and expensive the spaceship is
-IDEA: CLasses - not sure about that, as maybe it would be better to design spaceships completely freely, but if there were classes then perhaps something like:
-    - hauler (focus on cargo and shields)
-    - destroyer (weapons and hull)
-    - ranger (stealth and speed)
-    - command (drones)
-    - pirate (upgrade slots, some stats extremely good while others extremely bad, random with unique passives)
-    - exotic (special with ship-specific abilities)
+[Detailed spaceship notes](Spaceships)
 
-Spaceships determine base stats, number of component and relic slots as well as starting modules and their capacity (how many upgrades they can have)
+*(OOC - out of combat)*
 
-### Crew
-
-Always max 3 crew members active on the ship
-Each crew member has a species and classes - both of these provide buffs to the ship
-Some buffs stack while others dont (f.e. might be worth having 2 engineers but not 2 pilots)
-Additional N crew members may be "stored" for swapping out of combat in cryostasis
-    - **(FC)** should allow utilizing these hybernated members for special crew missions or leaving them to steward player-owned space stations (TBD)
-    - **(FFC)** manual turn based combat for crew missions
-
-### Ship Components
-
-Components can be traded, looted and freely swapped out of combat, probably also divided into D C B A S X tiers
-
-- Weapon:
-  - normal and **(FC)** artillery slots
-  - weapon types (TBD, IDEAS ONLY SO FAR)
-    - kinetic
-    - ion
-    - thermal
-    - nuclear (combination of previous 3)
-    - void ?
-    - psi ?
-- Shields
-  - point defense (vs missiles)
-  - plating
-  - forcefield
-- **(FC)** Drones (basically summons, some have special abilities, other will just tank a lil bit of damage while dealing their own)
-- Relics (rare passive items, go into special upgrade slots, can be freely swapped in and out)
-
-### Ship Modules
-
-Modules cannot be looted, but can be upgraded or swapped out at a cost in certain locations, like some specific space stations
-Per-module relic slots for module-specific relics, the ship itself should also have relic slots for "generic" relics
-Example modules:
-
-- navigation
-- combat AI (better energy in combat - basically "luck")
-- **(FC)** hacking
-- **(FC)** stealth
-- **(FC)** drone control
-- cargo (max loot, but also resource loss protection, better hiding of contraband etc)
-- generator
-- hyperdrive
-- subspace drive
-- ship scanner (determining the danger level and possible loot before engaing a ship)
-- surface probe (scanning planets and certain anomalies rewards)
+- IDEA: tiers D C B A S X determining the ship's quality and cost
+- SCRAPPED: ship "classes" such as hauler, destroyer, ranger etc.
+  - better quality has more systems, more component slots, better base stats
+- active crew of 3
+- OOC swappable components and their slot (weapons, shields, drones)
+- upgradable modules (f.e. generator, hyperdrive, scanner)
+- relic slots (special OOC swappable upgrades)
 
 ## Factions
 
