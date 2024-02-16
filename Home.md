@@ -1,3 +1,3 @@
 # Suterakira
 
-[(Work in progress notes](Notes)
+[Work in progress notes](Notes)
