@@ -75,7 +75,7 @@ Example modules:
 
 - IDEAS:
   - armoury: weapon slot count, weapon cooldowns, weapon-specific relics
-  - lab/workshop: module allowing limited daily "crafting" of some resources or consumables (which makes me think it would be cool to have a time-limited or even single-use relics, f.e. "overcharger" that)
+  - lab/workshop: module allowing limited daily "crafting" of some resources or consumables (which makes me think it would be cool to have a time-limited or even single-use relics, f.e. "overcharger" that boosts your stats for just 1 next fight)
   - cryochambers: max of hibernated crew, their protection, maybe even a very slow passive exp gain
   - **(FC)** phaser: S and X tier ships only, a chance to nullify damage, unlocks additional options for some anomalies and encounters
   - nanobots: free small auto-repair per system jump
