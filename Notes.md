@@ -36,7 +36,7 @@ Different combat rules for squad combat (3v3 f.e.) and boss fights (huge ships d
 ### Progression
 
 - Get better [spaceships](#spaceships)
-- Upgrade [spaceship systems](#ship-systems)
+- Upgrade [spaceship modules](#ship-modules)
 - Get better [crew](#crew)
 - **(FC)** Level crew up
 - Get better [spaceship components](#ship-components) (weapons/shields/drones)
@@ -60,7 +60,7 @@ Different combat rules for squad combat (3v3 f.e.) and boss fights (huge ships d
 
 - colonized: owned by a [faction](#factions), usually with options to trade, repair ship and get/turn-in a simple quest
 - **(FC)** hostile: taken over by a crisis, who tf knows yet, probably the same as barren for now
-- barren: perform a planet scan to have a chance to gain some resources / components, chance and the rewards may be improved by upgrading Surface Probe system.
+- barren: perform a planet scan to have a chance to gain some resources / components, chance and the rewards may be improved by upgrading Surface Probe module.
 
 ### Stations
 
@@ -72,7 +72,7 @@ Anomalies may show up as a result of another interaction or be available from th
 
 ### Encounters
 
-Encounter with a space ship, may be either automatic on f.e. system enter, or initiated by the player - can be stuff like trade, pirate attack, us attacking another vessel for resources (possible rep loss) etc.
+Encounter with a space ship, may be either automatic on f.e. entering a system, or initiated by the player - can be stuff like trade, pirate attack, us attacking another vessel for resources (possible rep loss) etc.
 
 Example ship types:
 
@@ -125,7 +125,7 @@ IDEA: CLasses - not sure about that, as maybe it would be better to design space
     - pirate (upgrade slots, some stats extremely good while others extremely bad, random with unique passives)
     - exotic (special with ship-specific abilities)
 
-Spaceships determine base stats, number of component and relic slots as well as starting systems and their capacity (how many upgrades they can have)
+Spaceships determine base stats, number of component and relic slots as well as starting modules and their capacity (how many upgrades they can have)
 
 ### Crew
 
@@ -156,11 +156,11 @@ Components can be traded, looted and freely swapped out of combat
 - **(FC)** Drones (basically summons, some have special abilities, other will just tank a lil bit of damage while dealing their own)
 - Relics (rare passive items, go into special upgrade slots, can be freely swapped in and out)
 
-### Ship Systems
+### Ship Modules
 
-Systems cannot be looted, but can be upgraded or swapped out at a cost in certain locations, like some specific stations
-Per-system relic slots for system-specific relics, the ship itself should also have relic slots for "generic" relics
-Example systems:
+Modules cannot be looted, but can be upgraded or swapped out at a cost in certain locations, like some specific space stations
+Per-module relic slots for module-specific relics, the ship itself should also have relic slots for "generic" relics
+Example modules:
 
 - navigation
 - combat AI (better energy in combat - basically "luck")
