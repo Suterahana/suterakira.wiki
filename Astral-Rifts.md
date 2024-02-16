@@ -27,4 +27,4 @@ Ends with a final boss fight.
 
 ### Epilogue - 1 week
 
-With the enemy defeated and Astral Rifts closed, what's left is to kill off the remaining Voidborne and start slowly setting up the lore for the next season.
+With the enemy defeated and the Astral Rifts closed, what's left is to kill off the remaining Voidborne and start slowly setting up the lore for the next season.
