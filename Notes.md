@@ -13,7 +13,7 @@
 - systems have predetermined stuff like planets and space stations / initial [faction](#factions) control, but most events are generated randomly
 - Each system contains 3-6 [interactions](#star-systems):
     - automatic: will show up on entering or on leaving a system
-    - manual: player is given a list of options and chooses from them, most events can be done in any ordered, with only very specific rare ones having some kind of time or N interactions limits
+    - manual: player is given a list of options and chooses from them, most events can be done in any order, with only very specific rare ones having some kind of time or N interactions limits
 - Same galaxy shared with all the players - entering system with another player presents some options for interaction (simple trade, non-lethal pvp battle to steal some resources, lethal pvp duel requiring agreement from the other player)
     - Each system with has a danger level and a controlling faction
 - Most [interactions](#star-systems) are individual to players encountering them with some rare ones being timed and "first come first served"
