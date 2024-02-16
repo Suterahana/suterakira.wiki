@@ -1,6 +1,7 @@
 # Notes
 
 **(FC)** - Future Content
+**(FFC)** - Far Future Content
 
 ## Gameplay Loop
 
@@ -9,25 +10,30 @@
 - Get n of anitimatter (hyperpsace fuel) every k hours (example: 2 every 8 hours, initially caps at 8 but the cap can be later increased by player account level - PAL, name TBD)
 - Use antimatter to make jumps to neighboring systems
 - Simple galaxy/system layout, with f.e. cardinal coords
-    - IDEA: galaxy can be divided into sectors each containing 15-20 systems, travelling from sector to sector takes more antimatter ? and can be done only via specific systems, sector denoted by letter, therefore example coordinates could be: A.3.5, B.0.0, C.2.8 etc, let's for now say 6 sectors x 15-20 systems
+  - IDEA: galaxy can be divided into sectors each containing 15-20 systems, travelling from sector to sector takes more antimatter ? and can be done only via specific systems, sector denoted by letter, therefore example coordinates could be: A.3.5, B.0.0, C.2.8 etc, let's for now say 6 sectors x 15-20 systems
 - systems have predetermined stuff like planets and space stations / initial [faction](#factions) control, but most events are generated randomly
 - Each system contains 3-6 [interactions](#star-systems):
-    - automatic: will show up on entering or on leaving a system
-    - manual: player is given a list of options and chooses from them, most events can be done in any order, with only very specific rare ones having some kind of time or N interactions limits
+  - automatic: will show up on entering or on leaving a system
+  - manual: player is given a list of options and chooses from them, most events can be done in any order, with only very specific rare ones having some kind of time or N interactions limits
 - Same galaxy shared with all the players - entering system with another player presents some options for interaction (simple trade, non-lethal pvp battle to steal some resources, lethal pvp duel requiring agreement from the other player)
-    - Each system has associated danger level and a controlling faction
+  - Each system has associated danger level and a controlling faction
 - Most [interactions](#star-systems) are individual to players encountering them with some rare ones being timed and "first come first served"
-    - IDEA: encountering certain space stations gives information on all the nearby timed shared events - players can "race" for them that way
+  - IDEA: encountering certain space stations gives information on all the nearby timed shared events - players can "race" for them that way
 
 ### Combat
 
-Should be complex but fully automatic, damages on spaceship and components can be lasting and need spending resources to fix them. 
+Should be complex but fully automatic, damages on spaceship and components can be lasting and need spending resources to fix them.
 
 Other than some pvp duels and some of the "dungeon" type events, battle lost = game over, you start again with a new ship, crew and in random place
 
 only PAL (Player Account Level, name TBD) carries over, with stuff like better starting options and certain traits/talents/passives, like increasing antimatter cap
 
+PAL NAME SUGGESTION: Unirenown or Astral Renown (AR)
+
 Different combat rules for squad combat (3v3 f.e.) and boss fights (huge ships divided into different segments that have to be defeated separatedly)
+
+**(FFC)** Turn based [crew](#crew) missions combat
+
 
 ### Progression
 
@@ -36,16 +42,17 @@ Different combat rules for squad combat (3v3 f.e.) and boss fights (huge ships d
 - Get better [crew](#crew)
 - **(FC)** Level crew up
 - Get better [spaceship components](#ship-components) (weapons/shields/drones)
-- Level up PAL
+- Level up PAL (astral renown / unirenown)
 - **(FC)** Gain reputation with [factions](#factions) (unlock more quests, trade discounts, etc.)
 - Influence galaxy via events and faction donations
-    - Example scenario: there's a star system controlled by faction X building a military space station. Next to it are the star systems controlled by hostiles, let's say current "crisis" The Swarm. Players may donate to this military station to help build it, if enough players donate in time, it will be built before The Swarm attack, battle event will be available and after some time another event will take the entire station to the hostile systems, allowing players to battle to regain control over them and collect even points, by killing hostiles and doing mini-events, for rewards when the event ends. If the players fail to donate enough for the military station (for example over tho course of week or two) all X faction assets in their system will be destroyed and the system will be overtaken by The Swarm.
+  - Example scenario: there's a star system controlled by faction X building a military space station. Next to it are the star systems controlled by hostiles, let's say current "crisis" The Swarm. Players may donate to this military station to help build it, if enough players donate in time, it will be built before The Swarm attack, battle event will be available and after some time another event will take the entire station to the hostile systems, allowing players to battle to regain control over them and collect even points, by killing hostiles and doing mini-events, for rewards when the event ends. If the players fail to donate enough for the military station (for example over tho course of week or two) all X faction assets in their system will be destroyed and the system will be overtaken by The Swarm.
 - A seasonal reset (full galaxy reset) every 1-3 months with new content updates and a new season "theme" (usually just the crisis type and associated events / rewards to them)
+- **(FFC)** player owned home system space stations
 - LEADERBOARDS:
-    - PvP
-    - Events - for example top x players participating in the same event spanning the entire sector will get the most reward, invasion scores etc
-    - Crisis research contribution
-    - **(FC)** Astral Tears (randomly generated small multiplayer dungeon instances - sort of like temporary L-Clusters)
+  - PvP
+  - Events - for example top x players participating in the same event spanning the entire sector will get the most reward, invasion scores etc
+  - Crisis research contribution
+  - **(FC)** Astral Tears (randomly generated small multiplayer dungeon instances - sort of like temporary L-Clusters)
 
 ## Star Systems
 
@@ -72,8 +79,8 @@ Encounter with a space ship, may be either automatic on f.e. system enter, or in
 Example ship types:
 
 - faction
-    - military
-    - civilians
+  - military
+  - civilians
 - pirates
 - crisis
 - **(FC)** sentient/organic ? (space amoebas and shit)
@@ -91,23 +98,23 @@ May span multiple systems or the entire sector as timed passive events, f.e. spe
 ## Resources
 
 - general:
-    - credits: main currency
-    - antimatter: fuel for jumping between systems, effectively time-gated "stamina"
-    - **(FC)** scrap: no idea yet lol, most likely for fixing/refilling drones, maybe also for makeshift upgrades/repairs at scavenger and pirate stations? stuff like that? TBD
+  - credits: main currency
+  - antimatter: fuel for jumping between systems, effectively time-gated "stamina"
+  - **(FC)** scrap: no idea yet lol, most likely for fixing/refilling drones, maybe also for makeshift upgrades/repairs at scavenger and pirate stations? stuff like that? TBD
 - consumables:
-    - beacons: needed to complete certain events or to force random encounters, TBD
-    - **(FC)** astral anchor: "teleport" to the capital of the current sector, maybe also used to temporarily group players together for some "wormhole/extradimensional" dungeon-like instance, TBD
-    - grey goo: "medkits": quick repair hull and components out of combat
-    - IDEA: Emergency FTL Engine - extremely rare single use respawn after lost battle token
+  - beacons: needed to complete certain events or to force random encounters, TBD
+  - **(FC)** astral anchor: "teleport" to the capital of the current sector, maybe also used to temporarily group players together for some "wormhole/extradimensional" dungeon-like instance, TBD
+  - grey goo: "medkits": quick repair hull and components out of combat
+  - IDEA: Emergency FTL Engine - extremely rare single use respawn after lost battle token
 - trade goods: those do nothing and are only used for selling - different types have different values per system/faction
-    - minerals
-    - trinkets
-    - medicine
-    - contraband (not allowed by certain faction, low risk of military faction vessel encounter and loss of rep, bought for cheap in legal regions and sold at much higher price in illegal ones)
+  - minerals
+  - trinkets
+  - medicine
+  - contraband (not allowed by certain faction, low risk of military faction vessel encounter and loss of rep, bought for cheap in legal regions and sold at much higher price in illegal ones)
 - research: these are basically a turn-in currency at resarch stations for rare upgrades and components, couple of types per season, for example:
-    - voidstrands (extradimensional crisis)
-    - synthcores (AI crisis)
-    - bioessence (swarm crisis)
+  - voidstrands (extradimensional crisis)
+  - synthcores (AI crisis)
+  - bioessence (swarm crisis)
 
 ## Spaceships
 
@@ -120,7 +127,7 @@ IDEA: CLasses - not sure about that, as maybe it would be better to design space
     - pirate (upgrade slots, some stats extremely good while others extremely bad, random with unique passives)
     - exotic (special with ship-specific abilities)
 
-Spaceships determine base stats, number of component and relic slots as well as starting systems and their capacity (how many upgrades they can have) 
+Spaceships determine base stats, number of component and relic slots as well as starting systems and their capacity (how many upgrades they can have)
 
 ### Crew
 
@@ -129,20 +136,21 @@ Each crew member has a species and classes - both of these provide buffs to the 
 Some buffs stack while others dont (f.e. might be worth having 2 engineers but not 2 pilots)
 Additional N crew members may be "stored" for swapping out of combat in cryostasis
     - **(FC)** should allow utilizing these hybernated members for special crew missions or leaving them to steward player-owned space stations (TBD)
+    - **(FFC)** manual turn based combat for crew missions
 
 ### Ship Components
 
 Components can be traded, looted and freely swapped out of combat
 
 - Weapon:
-    - normal and **(FC)** artillery slots
-    - weapon types (TBD, IDEAS ONLY SO FAR)
-        - kinetic
-        - ion
-        - thermal
-        - nuclear (combination of previous 3)
-        - void ?
-        - psi ?
+  - normal and **(FC)** artillery slots
+  - weapon types (TBD, IDEAS ONLY SO FAR)
+    - kinetic
+    - ion
+    - thermal
+    - nuclear (combination of previous 3)
+    - void ?
+    - psi ?
 - Shields
   - point defense (vs missiles)
   - plating
@@ -153,7 +161,7 @@ Components can be traded, looted and freely swapped out of combat
 ### Ship Systems
 
 Systems cannot be looted, but can be upgraded or swapped out at a cost in certain locations, like some specific stations
-Per-system relic slots for system-specific relics, the ship itself should also have relic slots for "generic" relics 
+Per-system relic slots for system-specific relics, the ship itself should also have relic slots for "generic" relics
 Example systems:
 
 - navigation
@@ -187,7 +195,7 @@ While all of these are technically "factions", the term will usually refer to th
 ### Neutral
 
 not sure yet tho, maybe pirates?
-**(FC)** maybe some shroud/psi/void related mysterious faction with weird and hard but highly rewarding quests 
+**(FC)** maybe some shroud/psi/void related mysterious faction with weird and hard but highly rewarding quests
 
 ### Unfriendly
 
