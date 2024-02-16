@@ -8,8 +8,7 @@
 
 ### Exploration
 
-- Get n of anitimatter (hyperpsace fuel) every k hours (example: 2 every 8 hours, initially caps at 8 but the cap can be later increased by player account level - PAL, name TBD)
-- PAL NAME SUGGESTION: Unirenown or Astral Renown (AR)
+- Get n of anitimatter (hyperpsace fuel) every k hours (example: 2 every 8 hours, initially caps at 8 but the cap can be later increased by player account level, Unirenown - UR)
 - Use antimatter to make jumps to neighboring systems
 - Simple galaxy/system layout, with f.e. cartesian coords
   - IDEA: galaxy can be divided into sectors each containing 15-20 systems, travelling from sector to sector takes more antimatter ? and can be done only via specific systems, sector denoted by letter, therefore example coordinates could be: A.3.5, B.0.0, C.2.8 etc, let's for now say 6 sectors x 15-20 systems
@@ -28,7 +27,7 @@ Should be complex but fully automatic, damages on spaceship and components can b
 
 Other than some pvp duels and some of the "dungeon" type events, battle lost = game over, you start again with a new ship, crew and in random place
 
-only PAL (Player Account Level, name TBD) carries over, with stuff like better starting options and certain traits/talents/passives, like increasing antimatter cap
+only UR (Player account evel, unirenown) carries over, with stuff like better starting options and certain traits/talents/passives, like increasing antimatter cap
 
 Different combat rules for squad combat (3v3 f.e.) and boss fights (huge ships divided into different segments that have to be defeated separatedly)
 
@@ -41,7 +40,7 @@ Different combat rules for squad combat (3v3 f.e.) and boss fights (huge ships d
 - Find and recruit better [crew](spaceships#crew)
 - **(FC)** Level crew up
 - Loot better [spaceship components](spaceships#ship-components) (weapons/shields/drones)
-- Level up PAL (astral renown / unirenown)
+- Level up UR (unirenown)
 - **(FC)** Gain reputation with [factions](#factions) (unlock more quests, trade discounts, etc.)
 - Influence galaxy via events and faction donations
   - Example scenario: there's a star system controlled by faction X building a military space station. Next to it are the star systems controlled by hostiles, let's say current "crisis" The Swarm. Players may donate to this military station to help build it, if enough players donate in time, it will be built before The Swarm attack, battle event will be available and after some time another event will take the entire station to the hostile systems, allowing players to battle to regain control over them and collect even points, by killing hostiles and doing mini-events, for rewards when the event ends. If the players fail to donate enough for the military station (for example over tho course of week or two) all X faction assets in their system will be destroyed and the system will be overtaken by The Swarm.
@@ -87,7 +86,7 @@ Example ship types:
 
 ### Beacons
 
-Distress signal: either a pirate trap, an anomaly, ship graveyard with some free resources, or an opportunity to help a stranded vessel for a lot of PAL exp
+Distress signal: either a pirate trap, an anomaly, ship graveyard with some free resources, or an opportunity to help a stranded vessel for a lot of UR exp
 
 ### Events
 
@@ -171,5 +170,4 @@ Similar to Stellaris crises
 
 ## TODOs and Suggestions
 
-- Settle on the name for PAL
 - Figure out if any of the modules would make sense to be changed to components
