@@ -9,10 +9,10 @@
 
 [I. Astral Rifts](Astral%20Rifts) (Voidborne)
 
-[II. Shadow Council](Shadow%20Council) (PvP Faction Control)
+II. Shadow Council (PvP Faction Control)
 
-[III. Synth Trifecta](Synth%20Trifecta) (Rogue AIs)
+III. Synth Trifecta (Rogue AIs)
 
-[IV. The Propagation](The%20Propagation) (Pestilence / The Swarm)
+IV. The Propagation (Pestilence / The Swarm)
 
 V. Omega Imperium (??)
