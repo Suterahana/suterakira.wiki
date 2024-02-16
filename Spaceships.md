@@ -29,8 +29,9 @@ Each crew member has a species and classes - both of these provide certain buffs
 Some buffs stack while others dont (f.e. might be worth having 2 engineers but not 2 pilots)
 
 Additional N crew members may be "stored" for swapping OOC in cryostasis
-    - **(FC)** should allow utilizing these hybernated members for special crew missions or leaving them to steward player-owned space stations (TBD)
-    - **(FFC)** manual turn based combat for crew missions
+
+- **(FC)** should allow utilizing these hybernated members for special crew missions or leaving them to steward player-owned space stations (TBD)
+- **(FFC)** manual turn based combat for crew missions
 
 ## Ship Components
 
