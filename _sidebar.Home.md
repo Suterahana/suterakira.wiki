@@ -1,6 +1,4 @@
-# Suterakira
-
-WORK IN PROGRESS, NOTES:
+# WORK IN PROGRESS NOTES
 
 # [Notes](Notes)
 
