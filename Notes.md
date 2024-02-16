@@ -212,4 +212,4 @@ Current idea is that each season will have story and events focusing on a single
 ## TODOs and Suggestions
 
 - Settle on the name for PAL
-- came up with different name for star system or ship system to avoid disambiguate the two without having to use 2 words each time
+- Come up with different name for star system or ship system to avoid disambiguate the two without having to use 2 words each time
