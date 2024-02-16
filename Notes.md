@@ -176,7 +176,7 @@ Example modules:
 
 ## Factions
 
-[Faction descriptions](faction_notes.md)
+[Faction descriptions](Factions)
 
 (ALL NAMES ARE PLACEHOLDERS AND TBD)
 
