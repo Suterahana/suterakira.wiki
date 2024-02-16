@@ -15,4 +15,4 @@ III. Synth Trifecta (Rogue AIs)
 
 IV. The Propagation (Pestilence / The Swarm)
 
-V. Omega Imperium (??)
+V. Omega Imperium (PvP + ??)
