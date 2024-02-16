@@ -177,43 +177,35 @@ Example systems:
 ## Factions
 
 (ALL NAMES ARE PLACEHOLDERS AND TBD)
-While all of these are technically "factions", the term will usually refer to the "stellaris mpire-like" ones that own planets and systems, the rest are either hostiles or organizations
 
-### Allied
+### Organizations
 
-- Research Association: stations to turn-in crisis currency, offer upgrades, events, quests and leaderboard rewards
-- Ranger Front: the organization players belong to, their stations will offer free goodies and repairs based on reputation, as well as host some events like planned system invasions/defenses with f.e. free teleport from their stationto those systems etc.
-- **(FC)** USDL (United Stellar Defense Legion): combined militaries of other friendly factions, relevant for endgame content
+- **Friendly**:
+  - Singularity Group: Singularity Insititues, which are stations to turn-in crisis currency that offer seasonal tech tree upgrades, events, quests and leaderboard rewards, at some point will start offering thigns like free repairs, direct "teleports" to certain special events etc.
+  - **(FC)** USDL (United Stellar Defense Legion): combined militaries of friendly Alliance Empires - relevant for endgame content
+- **Neutral**:
+  - Scrappers' Guild: special upgrades & quests, repairs, trade-in "scrap" currency maybe?
+  - **(FFC)** Shroud Conclaves - endgame weird and hard quests and events, faction used for specific timed seasonal events with their own currency and tech tree
+- **Unfriendly**:
+  - pirates: "semi-neutral" pirate group with their own Pirate's Bays and reputation
 
-### Friendly
+### Empires
 
-- Couple of factions akin to stellaris empires, some multi-species some single species, probably like 3-5 in total, each control some systems
-- Scrappers' Guild - special upgrades / quests
+Factions similar to stellaris empires, total of 4-5, f.e. may start with a sector controlled per each and varying relations with each other, probably somewhat different every season, possibly divided into Civilian and Military branches
 
-### Neutral
+### Hostiles
 
-not sure yet tho, maybe pirates?
-**(FC)** maybe some shroud/psi/void related mysterious faction with weird and hard but highly rewarding quests
-
-### Unfriendly
-
-**(FC)** Ravagers aka worse pirates?
-
-### Hostile (crisises)
+Similar to Stellaris crises, each season focuses on a single hostile faction, with others possible to encounter from time to time
 
 - Voidborne (extradimensional)
 - Pestilent (swarm)
-- Rogue AI
-- **(FC)** "Empire"? (human supremacist xenophobic empire cuz why not)
+- Rogue AI (a war between 2 rogue AIs that the entire galaxy gets caught up with, something like stellaris war in heaven between 2 fallen empires, the AIs fight themselves AND the rest of the galaxy to convert organics to batteries so no joining either side)
+- **(FC)** "Imperium"? (supremacist xenophobic faction cuz why not but, would be cool to have this kind of invading roman empire style spin on crisis, that is only semi-hostile and tolerating as long as you abide to their laws within their systems, but still needs to be fought with)
+- **(FC)** Ravagers: hostile pirate-ish organization, similar to khanate in stellaris, probably the only one that should be present in every season
 
-Current idea is that each season will have story and events focusing on a single crisis, but some rare singular systems or encounters utilizing other hostile factions should also exist
+Current idea is that each season will have a story and events focusing on a single crisis, but some rare singular systems or encounters utilizing other hostile factions should also exist
 
 ## TODOs and Suggestions
 
 - Settle on the name for PAL
-- Come up with a different name for either star system or ship system to disambiguate the two without having to use 2 words each time
-  - example: ship system -> ship module? in that case we would have "hot" swappable components (weapons, shields, drones) and semi-permament modules (piloting module, generator module, etc.)
 - Figure out if any of the modules would make sense to be changed to components
-- flesh out factions, figure out naming to disambiguate stellaris-like empires (basically big country-like factions) and the rest like organizations and hostiles
-  - the first make sense to be called factions and the rest organizations and hostiles but it would be nice to also have a name encompassing all of these
-  - or maybe give the stellaris-like stuff a different name, not empires though
