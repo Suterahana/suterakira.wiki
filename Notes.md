@@ -9,7 +9,7 @@
 - Get n of anitimatter (hyperpsace fuel) every k hours (example: 2 every 8 hours, initially caps at 8 but the cap can be later increased by player account level - PAL, name TBD)
 - Use antimatter to make jumps to neighboring systems
 - Simple galaxy/system layout, with f.e. cardinal coords
-    - IDEA: galaxy can be divided into sectors each containing 15-20 systems, travelling from sector to sector takes more antimatter ? and can be done only via specific systems, sector denoted by letter therfore example coordinates: A.3.5, B.0.0, C.2.8 etc, let's for now say 6 sectors x 15-20 systems
+    - IDEA: galaxy can be divided into sectors each containing 15-20 systems, travelling from sector to sector takes more antimatter ? and can be done only via specific systems, sector denoted by letter, therefore example coordinates could be: A.3.5, B.0.0, C.2.8 etc, let's for now say 6 sectors x 15-20 systems
 - systems have predetermined stuff like planets and space stations / initial [faction](#factions) control, but most events are generated randomly
 - Each system contains 3-6 [interactions](#star-systems):
     - automatic: will show up on entering or on leaving a system
