@@ -2,4 +2,4 @@
 
 # [General](Notes)
 
-### [Factions](Factions)
+- [Factions](Factions)
