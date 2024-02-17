@@ -24,6 +24,8 @@
 
 ### Combat
 
+Details in [Battles](Battles)
+
 Should be complex but fully automatic, damages on spaceship and components can be lasting and need spending resources to fix them.
 
 Other than some pvp duels and some of the "dungeon" type events, battle lost = game over, you start again with a new ship, crew and in random place

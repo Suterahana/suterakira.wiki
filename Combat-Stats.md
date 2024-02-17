@@ -1,5 +1,9 @@
 # Combat Stats
 
+- *[back to general Notes](Notes)*
+
+Relevant: [Battles](Battles)
+
 CT - Charge Time (the cooldown before the first use)
 
 Lots of these stats will be internal only and not available to the player for viewing

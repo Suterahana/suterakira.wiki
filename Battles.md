@@ -1,5 +1,7 @@
 # Battles
 
+*[back to general Notes](Notes)*
+
 Relevant: [Combat Stats](Combat%20Stats)
 
 **REVISION 1 - THIS WILL MOST LIKELY BE REVISITED AND REWORKED**

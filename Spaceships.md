@@ -20,6 +20,8 @@ Think of components like spaceship's equipment and modules as spaceship's "rooms
 
 Spaceships can take damage to the hull/plating during combat
 
+[Stats related to combat](Combat%20Stats)
+
 ## Crew
 
 Always max 3 crew members active on the ship
