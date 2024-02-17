@@ -52,3 +52,8 @@ AoE attacks choose targets with the following priority:
 - As opposed to normal ships, a single segment can be engaged by multiple enemy ships, however inactive segments are prioritized
 - If at any point enemy ship wins a battle and there are no other inactive ships on loser's side, a random ship engaged with colossal will switch target to that enemy ship
 - Segments engaged with multiple ships will select targets randomly from engaged ships, prioritizing NPCs over players
+
+
+## TODOs & Suggestions
+
+- Should weapons with multiple projectiles try to ever split them between the enemies? Or should they always focus the target? Should they hit the target all at once with a chance to overkill, or should only enough projectiles to destroy the target hit with the rest seeking other targets? Right now the idea is that they probably shouldn't ever split, as this is the difference between count and AoE, but maybe there should be a weapon tag or a rare upgrade allowing for that
