@@ -57,3 +57,4 @@ AoE attacks choose targets with the following priority:
 ## TODOs & Suggestions
 
 - Should weapons with multiple projectiles try to ever split them between the enemies? Or should they always focus the target? Should they hit the target all at once with a chance to overkill, or should only enough projectiles to destroy the target hit with the rest seeking other targets? Right now the idea is that they probably shouldn't ever split, as this is the difference between count and AoE, but maybe there should be a weapon tag or a rare upgrade allowing for that
+- hence, weapon tag idea - Splitter: all projectiles will attempt to evenly split among all valid targets 
