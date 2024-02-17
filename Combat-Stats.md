@@ -1,6 +1,6 @@
 # Combat Stats
 
-- *[back to general Notes](Notes)*
+*[back to general Notes](Notes)*
 
 Relevant: [Battles](Battles)
 
