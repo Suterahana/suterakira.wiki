@@ -4,8 +4,9 @@
 
 - [Spaceships](Spaceships)
 - [Factions](Factions)
-- [Battles](Battles)
 - [Combat Stats](Combat%20Stats)
+- [Battles](Battles)
+
 
 ## Seasons
 
