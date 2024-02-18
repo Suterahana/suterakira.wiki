@@ -11,7 +11,7 @@
     - Anomalies
   - Events
   - Quests
-- [Galaxy](Galaxy)
+- [Galaxy](#Galaxy)
   - Warping (travel)
 - Player Data
   - Ship
