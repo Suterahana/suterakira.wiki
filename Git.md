@@ -11,6 +11,5 @@ Branches naming scheme and structure:
     - `refactor/<feature_name>`
     - `bugfix/<bug_name or id>`
 - `/tool/<tool_name>` - tools, never merged into master
-  - `git switch --orphan <tool_name>`
 
 Commit messages will start with associated issue if any (ex. `#3 Initial commit`)
