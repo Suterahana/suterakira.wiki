@@ -10,6 +10,6 @@ Branches naming scheme and structure:
     - `feature/<feature_name>`
     - `refactor/<feature_name>`
     - `bugfix/<bug_name or id>`
-- `/tool/<tool_name>` - tools, never merged into master
+- `/tool/<tool_name>` - tools
 
 Commit messages will start with associated issue if any (ex. `#3 Initial commit`)
