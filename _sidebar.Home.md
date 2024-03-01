@@ -7,7 +7,12 @@
 - [Combat Stats](Combat%20Stats)
 - [Battles](Battles)
 
+
 ## Seasons
+
+<details>
+
+  <summary>Click for details</summary>  
 
 [I. Astral Rifts](Astral%20Rifts) (Voidborne)
 
@@ -18,6 +23,8 @@ III. Synth Trifecta (Rogue AIs)
 IV. The Propagation (Pestilence / The Swarm)
 
 V. Omega Imperium (PvP + ??)
+
+</details>
 
 # [Git](Git)
 
