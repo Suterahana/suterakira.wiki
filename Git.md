@@ -14,4 +14,5 @@ Branches naming scheme and structure:
 - `/tool/<issue-id>-<tool-name>`
 
 Commit messages will start with associated issue if any (ex. `#3 - Initial commit`)
+
 Example branch name: `feature/5-space-travel`
