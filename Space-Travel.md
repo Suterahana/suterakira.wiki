@@ -1,4 +1,4 @@
-# Warp Travel
+# Space Travel
 
 ## Galaxy Image
 
