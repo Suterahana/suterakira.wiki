@@ -23,7 +23,7 @@
     - Sci-fi font
   - Player location
     - Example: system name color
-- IDEA: in order to overpopulate that map with too much information at once I propose buttons that will switch map modes between:
+- IDEA: in order to not overpopulate that map with too much information at once I propose buttons that will switch map modes between:
   - Factions & Stations
   - Quests
   - Sector Exits
