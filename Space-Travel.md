@@ -30,7 +30,7 @@
   - Danger Level
   - IDEA 2: this could also change the displayed text in order to minimize it too
 - Buttons to switch between selected systems (perhaps a modal / dropdown?)
-- Button to warp if possible
+- Button to warp (when possible)
 
 ### TODO: assets in photoshop
 
