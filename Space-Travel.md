@@ -30,6 +30,7 @@
   - Small chance for random event when entering a wormhole
   - Wormholes open for 1-2 weeks
   - Some very expensive way to generate a wormhole manually on demand
+  - In rare cases certain sectors might have permanent connections in a form of Gateways
 
   
   
