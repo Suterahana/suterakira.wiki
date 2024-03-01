@@ -12,7 +12,7 @@
   - Events
   - Quests
 - [Galaxy](#Galaxy)
-  - Warping (travel)
+  - [Warping (travel)](Space%20Travel)
 - Player Data
   - Ship
     - Modules
