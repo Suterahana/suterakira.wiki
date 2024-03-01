@@ -22,6 +22,14 @@
 
 - tbd
 
+## Sector Warping
+
+- IDEA: Wormholes
+  - Randomly generating wormholes temporarily connecting 2 systems across sectors
+  - Pay at stations to predict the location of future wormholes
+  - Small chance for random event when entering a wormhole
+  - Wormholes open for 1-2 weeks
+  - Some very expensive way to generate a wormhole manually on demand
 
   
   
