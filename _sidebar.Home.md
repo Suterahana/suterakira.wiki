@@ -11,21 +11,26 @@
 ## Seasons
 
 <details>
+<summary>Expand details<br \></summary>  
 
-  <summary>Click for details</summary>  
-
-[I. Astral Rifts](Astral%20Rifts) (Voidborne)
-
-II. Shadow Council (PvP Faction Control)
-
-III. Synth Trifecta (Rogue AIs)
-
-IV. The Propagation (Pestilence / The Swarm)
-
-V. Omega Imperium (PvP + ??)
+- **I**: [Astral Rifts](Astral%20Rifts) (Voidborne)
+- **II**: Shadow Council (PvP Faction Control)
+- **III**: Synth Trifecta (Rogue AIs)
+- **IV**: The Propagation (Pestilence / The Swarm)
+- **V**: Omega Imperium (PvP + ??)
 
 </details>
 
 # [Git](Git)
 
+
 # [Concept Structure](Concept%20Structure)
+
+<details>
+  <summary>Expand details<br \></summary>  
+
+## WIP
+
+- [Space Travel](Space%20Travel)
+
+</details>
