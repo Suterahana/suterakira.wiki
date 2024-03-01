@@ -14,7 +14,7 @@
 - Player location
   - Example: system name color
 - Sector exit
-  - TBD
+  - TBD, open to suggestions, perhaps a marker, or a separate pages with a list of systems that are sector exits and their destinations
 
 ### TODO: assets in photoshop
 
